@@ -1,0 +1,4 @@
+split,rows,benign,malicious,captures
+train,16100,10288,5812,CTU-IoT-Malware-Capture-1-1conn.log.labeled.csv | CTU-IoT-Malware-Capture-20-1conn.log.labeled.csv | CTU-IoT-Malware-Capture-21-1conn.log.labeled.csv | CTU-IoT-Malware-Capture-35-1conn.log.labeled.csv | CTU-IoT-Malware-Capture-44-1conn.log.labeled.csv | CTU-IoT-Malware-Capture-48-1conn.log.labeled.csv | CTU-IoT-Malware-Capture-60-1conn.log.labeled.csv | CTU-IoT-Malware-Capture-9-1conn.log.labeled.csv
+validation,3450,1536,1914,CTU-IoT-Malware-Capture-42-1conn.log.labeled.csv | CTU-IoT-Malware-Capture-8-1conn.log.labeled.csv
+test,3450,756,2694,CTU-IoT-Malware-Capture-3-1conn.log.labeled.csv | CTU-IoT-Malware-Capture-34-1conn.log.labeled.csv
