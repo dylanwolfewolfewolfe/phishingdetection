@@ -1,11 +1,9 @@
 model,capture,proto,flows,errors,error_rate
-MLP,CTU-IoT-Malware-Capture-3-1conn.log.labeled.csv,icmp,140,0,0.0
-MLP,CTU-IoT-Malware-Capture-3-1conn.log.labeled.csv,tcp,2982,1372,0.460093896713615
-MLP,CTU-IoT-Malware-Capture-3-1conn.log.labeled.csv,udp,83,0,0.0
-MLP,CTU-IoT-Malware-Capture-34-1conn.log.labeled.csv,tcp,13,11,0.8461538461538461
-MLP,CTU-IoT-Malware-Capture-34-1conn.log.labeled.csv,udp,232,0,0.0
-Gradient Boosting,CTU-IoT-Malware-Capture-3-1conn.log.labeled.csv,icmp,140,0,0.0
-Gradient Boosting,CTU-IoT-Malware-Capture-3-1conn.log.labeled.csv,tcp,2982,317,0.10630449362843729
-Gradient Boosting,CTU-IoT-Malware-Capture-3-1conn.log.labeled.csv,udp,83,0,0.0
-Gradient Boosting,CTU-IoT-Malware-Capture-34-1conn.log.labeled.csv,tcp,13,11,0.8461538461538461
-Gradient Boosting,CTU-IoT-Malware-Capture-34-1conn.log.labeled.csv,udp,232,0,0.0
+MLP,CTU-IoT-Malware-Capture-42-1conn.log.labeled.csv,tcp,468,115,0.24572649572649571
+MLP,CTU-IoT-Malware-Capture-42-1conn.log.labeled.csv,udp,530,0,0.0
+MLP,CTU-IoT-Malware-Capture-8-1conn.log.labeled.csv,tcp,1915,487,0.25430809399477805
+MLP,CTU-IoT-Malware-Capture-8-1conn.log.labeled.csv,udp,537,0,0.0
+Gradient Boosting,CTU-IoT-Malware-Capture-42-1conn.log.labeled.csv,tcp,468,468,1.0
+Gradient Boosting,CTU-IoT-Malware-Capture-42-1conn.log.labeled.csv,udp,530,0,0.0
+Gradient Boosting,CTU-IoT-Malware-Capture-8-1conn.log.labeled.csv,tcp,1915,0,0.0
+Gradient Boosting,CTU-IoT-Malware-Capture-8-1conn.log.labeled.csv,udp,537,0,0.0
